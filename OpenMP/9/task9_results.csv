@@ -1,0 +1,9 @@
+Method,TotalThreads,Config,Time
+Outer,4,4x1,0.00291109
+Nested,4,2x2,0.021672
+Outer,6,6x1,0.00236201
+Nested,6,2x3,0.02459
+Nested,6,3x2,0.0156152
+Outer,8,8x1,0.00285387
+Nested,8,2x4,0.032124
+Nested,8,4x2,0.0139821
